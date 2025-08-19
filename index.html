@@ -1,0 +1,59 @@
+<!-- Задание: Создать "Квиз" (Быстрый тест)
+Описание задачи:
+Создайте компонент "Квиз", в котором пользователь отвечает на серию вопросов, а по завершении показывается результат.
+
+Требования:
+Вопросы и ответы:  
+
+Задать массив вопросов с вариантами ответов и правильным ответом.
+Можно сделать 3-5 вопросов.
+Интерфейс:  
+
+Для каждого вопроса показывать его текст и варианты ответов в виде радиокнопок или кнопок.
+Кнопка "Далее" для перехода к следующему вопросу.
+Подсчет результата:  
+
+После последнего вопроса показать количество правильных ответов.
+Можно добавить сообщение "Поздравляем!", если все правильно, или "Попробуйте снова".
+Дополнительно:  
+
+Возможность пройти тест заново.
+Таймер ограничения времени на весь тест или на каждый вопрос (по желанию). -->
+
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="question">
+      <p class="question-text"></p>
+      <ul class="answers">
+        <li name="answer" id="a" class="answers-li">
+          <input name="answer" class="answer" type="radio" />
+          <p class="answer-text"></p>
+        </li>
+        <li id="b" class="answers-li">
+          <input name="answer" class="answer" type="radio" />
+          <p class="answer-text"></p>
+        </li>
+        <li id="c" class="answers-li">
+          <input name="answer" class="answer" type="radio" />
+          <p class="answer-text"></p>
+        </li>
+        <li id="d" class="answers-li">
+          <input name="answer" class="answer" type="radio" />
+          <p class="answer-text"></p>
+        </li>
+      </ul>
+      <div class="buttons">
+        <button class="button back">Назад</button>
+        <button class="button next">Далее</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
